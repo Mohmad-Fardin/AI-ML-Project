@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# UV
+.uv/
+uv.lock
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# MLflow
+mlflow/artifacts/
+mlflow/mlruns/
+mlflow/models/
+
+# Data files (large CSVs)
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# Keep structure but ignore large files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks (not allowed in this project)
+*.ipynb
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Model artifacts (if saved locally)
+models/
+*.pkl
+*.joblib
+*.h5
+*.pb
+
+# Screenshots (will be committed but keep organized)
+screenshots/*.png
+screenshots/*.jpg
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
